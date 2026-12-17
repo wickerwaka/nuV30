@@ -10,8 +10,7 @@ This is an experiment with AI driven hardware reverse engineering. Various agent
 | path | what |
 |---|---|
 | `de10_pcb/` | KiCad adapter board — schematic, PCB, fabrication outputs |
-| `hdl/` | Quartus project: MiSTer harness, `rtl/ucore/` (the core), `rtl/core/` (archived FSM core), `tb/` (Verilator benches) |
-| `sim/` | the microcode-driven C++ reference model (`v30sim`) |
+| `hdl/` | Quartus project: MiSTer harness, `rtl/ucore/` (the core), `tb/` (Verilator benches) |
 | `sw/` | capture tools, suite emitter, scorers, and every standing gate |
 | `tests/v30/` | golden suites captured from silicon |
 | `docs/raw/`, `docs/converted/` | vendor manuals (scans + text) |
@@ -99,3 +98,13 @@ Additional die-level and functional context:
   (Oct 79) for the max-mode bus protocol and queue-status semantics.
 - **MiSTer** — the DE10-Nano framework (`hdl/sys/`) this harness is built in.
 
+---
+
+## License
+
+Unless specified elsewhere (for example, in a file's own header), all source
+code in this repository is licensed under the **GNU General Public License,
+version 2 or (at your option) any later version** (`GPL-2.0-or-later`). See
+[`LICENSE`](LICENSE) for the full text.
+
+The V20/V30 microcode is in the **public domain**.
